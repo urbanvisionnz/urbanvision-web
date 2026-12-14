@@ -20,5 +20,5 @@ Then open http://localhost:8000
 - Add photos to `public/img/` as .webp (around 1800px on the long edge) and reference them as `img/name.webp`.
 
 ## The enquiry form
-It opens the visitor's email app with a message to stuart@urbanvision.org.nz. To capture enquiries
+It opens the visitor's email app with a message to stu@urbanvision.org.nz. To capture enquiries
 without email (e.g. into a sheet or CRM), add a small Worker script with a POST /api/enquiry route.

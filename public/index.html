@@ -140,18 +140,6 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
   </div>
 </section>
 
-<!-- ============ MARQUEE ============ -->
-<style>
-.marq{background:var(--deep);color:var(--on-deep);padding:22px 0;overflow:hidden;white-space:nowrap;transition:background .5s}
-.marq div{display:inline-flex;gap:48px;animation:slide 38s linear infinite;padding-right:48px;font-family:Fraunces,serif;font-size:clamp(1.3rem,1rem + 1.2vw,2.1rem);font-style:italic}
-.marq span{display:inline-flex;align-items:center;gap:48px}.marq span::after{content:"";width:14px;height:14px;border-radius:50%;background:var(--accent)}
-.marq:hover div{animation-play-state:paused}
-@keyframes slide{to{transform:translateX(-100%)}}
-</style>
-<div class="marq" aria-label="Welcome to the stretchy whānau. An apostolic order. Not a programme, not a social service. A movement.">
-  <div aria-hidden="true"><span>Welcome to the stretchy whānau</span><span>An apostolic order</span><span>Not a programme</span><span>Not a social service</span><span>A movement</span><span>Kanohi ki te kanohi</span><span>Milk-sharing distance</span></div><div aria-hidden="true"><span>Welcome to the stretchy whānau</span><span>An apostolic order</span><span>Not a programme</span><span>Not a social service</span><span>A movement</span><span>Kanohi ki te kanohi</span><span>Milk-sharing distance</span></div>
-</div>
-
 <!-- ============ PATHWAYS ============ -->
 <style>
 .paths{padding:clamp(80px,10vw,140px) 0}
@@ -224,7 +212,8 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
 .jpics figure{margin:0;position:absolute;border-radius:24px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);transition:transform .6s cubic-bezier(.2,.8,.2,1),z-index 0s .3s}
 .jpics figure img{width:100%;height:100%;object-fit:cover}
 .jpics .a{inset:0 28% 12% 0;transform:rotate(-3deg)}
-.jpics .b{inset:30% 0 0 38%;transform:rotate(4deg);border:6px solid var(--deep)}
+.jpics .b{inset:auto 0 0 auto;width:62%;aspect-ratio:1;transform:rotate(4deg);border:6px solid var(--deep);background:#f3efe6}
+.jpics .b img{object-fit:contain}
 .jpics figure:hover{transform:rotate(0) scale(1.03);z-index:2}
 .rhythm{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:2px}
 .rhythm li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;padding:18px 0;border-top:1px solid color-mix(in srgb,var(--on-deep) 22%,transparent)}
@@ -297,6 +286,7 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
 .track{display:flex;gap:22px;padding:0 clamp(20px,5vw,72px);will-change:transform}
 .slide{flex:none;width:min(440px,78vw);height:min(56vh,520px);border-radius:28px;overflow:hidden;position:relative;margin:0}
 .slide img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.slide.fit{background:#f3efe6}.slide.fit img{object-fit:contain;padding:16px 16px 90px}
 .slide:hover img{transform:scale(1.07)}
 .slide figcaption{position:absolute;inset:auto 0 0;padding:60px 22px 20px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff}
 .slide figcaption b{display:block;font-family:Fraunces,serif;font-size:1.4rem}
@@ -315,7 +305,7 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
       <figure class="slide"><img src="img/candle.webp" alt="Candle, cross and prayer stones" loading="lazy"><figcaption><b>Held in prayer</b>Every team keeps rhythms of prayer and rest.</figcaption></figure>
       <div class="slide text alt"><q>We live in milk-sharing distance.</q><span>Close enough to borrow, close enough to notice</span></div>
       <figure class="slide"><img src="img/hui.webp" alt="Orange sunrise over a lake fringed with reeds" loading="lazy"><figcaption><b>Sunrise hui</b>Beginning the day together, facing the light.</figcaption></figure>
-      <figure class="slide"><img src="img/protest.webp" alt="Linocut: Prayer as Protest" loading="lazy"><figcaption><b>Prayer as protest</b>Faith that stands alongside its neighbours.</figcaption></figure>
+      <figure class="slide fit"><img src="img/protest.webp" alt="Linocut: Prayer as Protest" loading="lazy"><figcaption><b>Prayer as protest</b>Faith that stands alongside its neighbours.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -462,7 +452,7 @@ fieldset{border:0;padding:0;margin:0}legend{font-weight:700;margin-bottom:8px}
       <div class="kicker" style="color:inherit;opacity:.85">Whakapā mai · Get in touch</div>
       <h2>Start a conversation about where you might belong.</h2>
       <p class="lede" style="color:inherit;opacity:.9">Whether you want to find out more, join a team, or find Christian community out on the edges — tell us a little about yourself and we'll be in touch.</p>
-      <div class="person"><span class="mask" aria-hidden="true"></span><div><b>Stu McCann</b>Order Leader · Urban Vision<br><a href="mailto:stuart@urbanvision.org.nz">stuart@urbanvision.org.nz</a></div></div>
+      <div class="person"><span class="mask" aria-hidden="true"></span><div><b>Stu McCann</b><a href="mailto:stuart@urbanvision.org.nz">stuart@urbanvision.org.nz</a></div></div>
     </div>
     <form id="form" class="rv" novalidate>
       <div class="two">
@@ -480,7 +470,7 @@ fieldset{border:0;padding:0;margin:0}legend{font-weight:700;margin-bottom:8px}
       <label>Nearest place<select name="place" id="f-place"><option value="">Not sure yet</option><option>Ngatiawa / Reikorangi Valley</option><option>Wellington</option><option>Porirua</option><option>Whanganui</option><option>Horowhenua &amp; Wairarapa</option><option>Auckland</option><option>Somewhere else</option></select></label>
       <label>Anything you'd like us to know?<textarea name="msg" id="f-msg" rows="4"></textarea></label>
       <button class="btn solid" type="submit"><span>Send to Stu</span> <span class="arr">→</span></button>
-      <p id="sent" role="status">Your email app should open with your message ready to send. If it doesn't, write to <b>stuart@urbanvision.org.nz</b>.</p>
+      <p id="sent" role="status">Your email app should open with your message ready to send. If it doesn't, write to <b>stu@urbanvision.org.nz</b>.</p>
     </form>
   </div>
 </section>
@@ -619,7 +609,7 @@ $('#form').addEventListener('submit',e=>{
   const ints=$$('.chips input:checked').map(i=>i.value).join(', ')||'Not specified';
   const body=`Kia ora Stu,\n\nName: ${name.value}\nEmail: ${email.value}\nInterested in: ${ints}\nNearest place: ${$('#f-place').value||'Not sure yet'}\n\n${$('#f-msg').value}`;
   $('#sent').style.display='block';
-  location.href=`mailto:stuart@urbanvision.org.nz?subject=${encodeURIComponent('Urban Vision enquiry from '+name.value)}&body=${encodeURIComponent(body)}`;
+  location.href=`mailto:stu@urbanvision.org.nz?subject=${encodeURIComponent('Urban Vision enquiry from '+name.value)}&body=${encodeURIComponent(body)}`;
 });
 }
 </script>
