@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-NZ" data-scheme="pohutukawa">
+<html lang="en-NZ" data-scheme="pounamu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,10 +14,8 @@
 <style>
 @font-face{font-family:'Fjalla One';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/fjalla-one.woff2) format('woff2')}
 /* Colour schemes: each one sets the same eight roles */
-:root,[data-scheme=pohutukawa]{--bg:#fff8f1;--bg2:#fdebdc;--ink:#22130f;--muted:#6a5148;--brand:#c4122f;--on-brand:#fff;--support:#0f5c4d;--on-support:#fff;--accent:#ffb81c;--deep:#2b0d10;--on-deep:#fff3e6;color-scheme:light}
-[data-scheme=moana]{--bg:#f2fafb;--bg2:#dcf0f2;--ink:#0b1d26;--muted:#3f5a66;--brand:#006d9c;--on-brand:#fff;--support:#0a7f78;--on-support:#fff;--accent:#ff7043;--deep:#05202d;--on-deep:#e8f7fb;color-scheme:light}
 [data-scheme=kowhai]{--bg:#fffbeb;--bg2:#fff0bd;--ink:#1f1a0a;--muted:#5d5230;--brand:#f2b705;--on-brand:#1f1a0a;--support:#1d4e89;--on-support:#fff;--accent:#e4364b;--deep:#17253a;--on-deep:#fff6d6;color-scheme:light}
-[data-scheme=pounamu]{--bg:#f3f9f4;--bg2:#dcede0;--ink:#0c1f15;--muted:#456352;--brand:#11795a;--on-brand:#fff;--support:#b8400f;--on-support:#fff;--accent:#f5c542;--deep:#082a1e;--on-deep:#eaf6ee;color-scheme:light}
+:root,[data-scheme=pounamu]{--bg:#f3f9f4;--bg2:#dcede0;--ink:#0c1f15;--muted:#456352;--brand:#11795a;--on-brand:#fff;--support:#b8400f;--on-support:#fff;--accent:#f5c542;--deep:#082a1e;--on-deep:#eaf6ee;color-scheme:light}
 [data-scheme=rangi]{--bg:#fbf7ff;--bg2:#ece2fa;--ink:#1b1025;--muted:#5b4a6b;--brand:#6b2fa0;--on-brand:#fff;--support:#d1495b;--on-support:#fff;--accent:#ffc857;--deep:#1e1030;--on-deep:#f6efff;color-scheme:light}
 [data-scheme=whenua]{--bg:#f7f2e7;--bg2:#ece2cd;--ink:#2e2218;--muted:#6b5d4e;--brand:#9a4a30;--on-brand:#fff;--support:#3f5a38;--on-support:#fff;--accent:#d4a843;--deep:#1a1410;--on-deep:#f7f2e7;color-scheme:light}
 [data-scheme=po]{--bg:#14110f;--bg2:#211b17;--ink:#f6eee4;--muted:#c4b6a6;--brand:#ff6b4a;--on-brand:#1a0e0a;--support:#3fb8a5;--on-support:#07130f;--accent:#ffd166;--deep:#050403;--on-deep:#f6eee4;color-scheme:dark}
@@ -511,8 +509,6 @@ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---- Colour schemes ---- */
 const schemes=[
- {id:'pohutukawa',name:'Pōhutukawa',c:['#c4122f','#0f5c4d','#ffb81c']},
- {id:'moana',name:'Moana',c:['#006d9c','#0a7f78','#ff7043']},
  {id:'kowhai',name:'Kōwhai',c:['#f2b705','#1d4e89','#e4364b']},
  {id:'pounamu',name:'Pounamu',c:['#11795a','#b8400f','#f5c542']},
  {id:'rangi',name:'Rangi',c:['#6b2fa0','#d1495b','#ffc857']},
@@ -529,7 +525,7 @@ function setScheme(id,save){
 }
 let saved=null;try{saved=localStorage.getItem('uv-scheme')}catch(e){}
 const wantsDark=root.dataset.theme==='dark'||(!root.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
-setScheme(saved&&schemes.some(s=>s.id===saved)?saved:(wantsDark?'po':'pohutukawa'),false);
+setScheme(saved&&schemes.some(s=>s.id===saved)?saved:(wantsDark?'po':'pounamu'),false);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)setScheme(b.dataset.s,true)});
 const pal=$('#palette'),swb=$('#swbtn');
 swb.addEventListener('click',e=>{e.stopPropagation();const o=pal.classList.toggle('open');swb.setAttribute('aria-expanded',o)});
