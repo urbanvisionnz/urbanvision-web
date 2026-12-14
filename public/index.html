@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en-NZ" data-scheme="pohutukawa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urban Vision — Joining Jesus in the Neighbourhood</title>
+<meta name="claude:search" content="A one-page website for Urban Vision, an apostolic order in Aotearoa New Zealand whose members relocate to live, pray and give their best alongside people at the edge. Visitors read about its three strands and textures, see where teams live, follow the Catch it, Live it, Own it formation path and send an enquiry. Bold colour bands, photographs, hand-drawn icons and a colour-scheme switcher; a church or community landing page.">
+<meta name="description" content="Urban Vision is an apostolic order in Aotearoa New Zealand — a movement of people who relocate to live, pray, and give our best alongside those at the edge.">
+<meta property="og:title" content="Urban Vision — Joining Jesus in the Neighbourhood">
+<meta property="og:description" content="A movement of people who relocate to live, pray, and give our best alongside those at the edge.">
+<meta property="og:image" content="img/hui.webp">
+<link rel="icon" href="img/brand/bird.png">
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Fraunces;font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/fraunces-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+2000-206F,U+2122,U+2212}
+@font-face{font-family:Fraunces;font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/fraunces-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+0304,U+1E00-1EFF}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:300 700;font-display:swap;src:url(fonts/fraunces-italic-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:300 700;font-display:swap;src:url(fonts/fraunces-italic-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+0304,U+1E00-1EFF}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:300 800;font-display:swap;src:url(fonts/public-sans-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2122,U+2212}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:300 800;font-display:swap;src:url(fonts/public-sans-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+0304,U+1E00-1EFF}
+/* Colour schemes: each one sets the same eight roles */
+:root,[data-scheme=pohutukawa]{--bg:#fff8f1;--bg2:#fdebdc;--ink:#22130f;--muted:#6a5148;--brand:#c4122f;--on-brand:#fff;--support:#0f5c4d;--on-support:#fff;--accent:#ffb81c;--deep:#2b0d10;--on-deep:#fff3e6;color-scheme:light}
+[data-scheme=moana]{--bg:#f2fafb;--bg2:#dcf0f2;--ink:#0b1d26;--muted:#3f5a66;--brand:#006d9c;--on-brand:#fff;--support:#0a7f78;--on-support:#fff;--accent:#ff7043;--deep:#05202d;--on-deep:#e8f7fb;color-scheme:light}
+[data-scheme=kowhai]{--bg:#fffbeb;--bg2:#fff0bd;--ink:#1f1a0a;--muted:#5d5230;--brand:#f2b705;--on-brand:#1f1a0a;--support:#1d4e89;--on-support:#fff;--accent:#e4364b;--deep:#17253a;--on-deep:#fff6d6;color-scheme:light}
+[data-scheme=pounamu]{--bg:#f3f9f4;--bg2:#dcede0;--ink:#0c1f15;--muted:#456352;--brand:#11795a;--on-brand:#fff;--support:#b8400f;--on-support:#fff;--accent:#f5c542;--deep:#082a1e;--on-deep:#eaf6ee;color-scheme:light}
+[data-scheme=rangi]{--bg:#fbf7ff;--bg2:#ece2fa;--ink:#1b1025;--muted:#5b4a6b;--brand:#6b2fa0;--on-brand:#fff;--support:#d1495b;--on-support:#fff;--accent:#ffc857;--deep:#1e1030;--on-deep:#f6efff;color-scheme:light}
+[data-scheme=whenua]{--bg:#f7f2e7;--bg2:#ece2cd;--ink:#2e2218;--muted:#6b5d4e;--brand:#9a4a30;--on-brand:#fff;--support:#3f5a38;--on-support:#fff;--accent:#d4a843;--deep:#1a1410;--on-deep:#f7f2e7;color-scheme:light}
+[data-scheme=po]{--bg:#14110f;--bg2:#211b17;--ink:#f6eee4;--muted:#c4b6a6;--brand:#ff6b4a;--on-brand:#1a0e0a;--support:#3fb8a5;--on-support:#07130f;--accent:#ffd166;--deep:#050403;--on-deep:#f6eee4;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:clip;transition:background .5s,color .5s}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;margin:0 0 .4em;letter-spacing:-.01em}
+h2{font-size:clamp(2.2rem,1.6rem + 3vw,4rem)}h3{font-size:clamp(1.35rem,1.2rem + .6vw,1.75rem)}
+p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+.lede{font-size:clamp(1.1rem,1rem + .5vw,1.35rem);color:var(--muted)}.kicker{font-weight:700;font-size:.95rem;color:var(--brand);margin-bottom:.6rem}
+.btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:.75em 1.4em;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid currentColor;position:relative;overflow:hidden;isolation:isolate;transition:color .3s,transform .3s;cursor:pointer;font:inherit;font-weight:700;background:none;color:inherit}
+.btn.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn{transition:color .3s,background .3s,transform .3s,box-shadow .3s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px -10px rgba(0,0,0,.45)}.btn:not(.solid):hover{background:var(--hb,var(--ink));color:var(--hc,var(--bg));border-color:var(--hb,var(--ink))}
+.btn .arr{transition:transform .3s}.btn:hover .arr{transform:translateX(4px)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.mask{display:inline-block;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<style>
+#bar{position:fixed;top:0;left:0;height:4px;width:100%;background:var(--accent);transform-origin:left;transform:scaleX(0);z-index:60}
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,box-shadow .4s,padding .4s;padding:18px 0}
+.nav.solidnav{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 color-mix(in srgb,var(--ink) 12%,transparent);padding:8px 0}
+.nav:not(.solidnav){color:#fff;background:linear-gradient(rgba(0,0,0,.38),transparent)}.nav:not(.solidnav) .logo,.nav:not(.solidnav) .menu{color:#fff}.nav:not(.solidnav) .logo .mask{color:#fff}.nav:not(.solidnav) .links a::after{background:#fff}.nav:not(.solidnav) .swbtn{border-color:#fff}
+@media(max-width:960px){.nav .links{color:var(--ink)}}
+.nav .wrap{display:flex;align-items:center;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:Fraunces,serif;font-weight:700;font-size:1.25rem}
+.logo .mask{--m:url(img/brand/bird.png);width:44px;height:40px;color:var(--brand)}
+.links{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.links a{display:block;padding:10px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;position:relative}
+.links a::after{content:"";position:absolute;left:12px;right:12px;bottom:6px;height:2px;background:var(--brand);transform:scaleX(0);transition:transform .3s}
+.links a:hover::after,.links a.on::after{transform:scaleX(1)}
+.swbtn{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:conic-gradient(var(--brand) 0 33%,var(--support) 0 66%,var(--accent) 0);cursor:pointer;flex:none}
+.menu{display:none;width:44px;height:44px;border:0;background:none;color:var(--ink);cursor:pointer;flex:none}
+.menu i{display:block;height:2px;background:currentColor;margin:6px 10px;transition:transform .3s}
+.palette{position:absolute;right:20px;top:calc(100% + 8px);background:var(--bg);color:var(--ink);border-radius:20px;padding:16px;box-shadow:0 20px 60px rgba(0,0,0,.25);width:min(340px,calc(100vw - 40px));opacity:0;visibility:hidden;transform:translateY(-8px);transition:.25s}
+.palette.open{opacity:1;visibility:visible;transform:none}
+.palette p{font-weight:700;margin:0 0 10px}
+.schemes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.schemes button{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 10px;border-radius:12px;border:2px solid transparent;background:var(--bg2);color:var(--ink);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;text-align:left}
+.schemes button[aria-pressed=true]{border-color:var(--ink)}
+.schemes b{width:26px;height:26px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 2px rgba(255,255,255,.6)}
+@media(max-width:960px){.menu{display:block}.links{position:fixed;inset:64px 12px auto;flex-direction:column;background:var(--bg);border-radius:20px;padding:12px;box-shadow:0 20px 60px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(-10px);transition:.25s}.links.open{opacity:1;visibility:visible;transform:none}.links a{padding:14px 16px;font-size:1.1rem}.swbtn{margin-left:auto}}
+</style>
+<div id="bar" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mask" aria-hidden="true"></span>Urban Vision</a>
+    <ul class="links" id="links">
+      <li><a href="#kaupapa">Kaupapa</a></li>
+      <li><a href="#jesus">Jesus</a></li>
+      <li><a href="#textures">Textures</a></li>
+      <li><a href="#places">Where we are</a></li>
+      <li><a href="#journey">Join</a></li>
+      <li><a href="#connect">Whakapā mai</a></li>
+    </ul>
+    <button class="swbtn" id="swbtn" aria-label="Change colour scheme" aria-expanded="false" aria-controls="palette"></button>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="links"><i></i><i></i><i></i></button>
+  </div>
+  <div class="palette" id="palette" role="dialog" aria-label="Colour schemes">
+    <p>Choose a colour scheme</p>
+    <div class="schemes" id="schemes"></div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<style>
+.hero{min-height:100svh;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--brand);color:var(--on-brand);position:relative;overflow:hidden;transition:background .5s,color .5s}
+.hero .copy{padding:clamp(110px,14vh,160px) clamp(20px,5vw,72px) 80px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2}
+.hero .eyebrow{font-weight:700;opacity:.9;margin-bottom:1rem}
+.hero h1{font-size:clamp(3rem,1.8rem + 5.6vw,7.2rem);line-height:.95;margin-bottom:.35em}
+.hero h1 em{font-style:italic;font-weight:400;display:block}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom}
+.hero h1 .w>span{display:inline-block;transform:translateY(105%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*90ms + 150ms)}
+@keyframes up{to{transform:none}}
+.hero .copy p{font-size:clamp(1.1rem,1rem + .55vw,1.45rem);max-width:34ch;margin-bottom:1.8rem}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero{--hb:var(--on-brand);--hc:var(--brand)}.hero .btn.solid{background:var(--on-brand);color:var(--brand);border-color:var(--on-brand)}
+.hero .pics{position:relative;min-height:60vh}
+.hero .pics .big{position:absolute;inset:0;overflow:hidden}
+.hero .pics .big img{width:100%;height:120%;object-fit:cover;will-change:transform}
+.hero .pics .small{position:absolute;left:-14%;bottom:9%;width:min(320px,48%);aspect-ratio:4/3;border-radius:24px;overflow:hidden;border:6px solid var(--brand);box-shadow:0 30px 60px rgba(0,0,0,.35);z-index:3;transition:transform .5s}
+.hero .pics .small:hover{transform:rotate(-2deg) scale(1.04)}
+.hero .pics .small img{width:100%;height:100%;object-fit:cover}
+.hero .badge{position:absolute;right:24px;top:110px;z-index:3;width:120px;height:120px;border-radius:50%;background:var(--accent);color:#1a1209;display:grid;place-items:center;text-align:center;font-family:Fraunces,serif;font-weight:600;font-size:.95rem;line-height:1.15;padding:12px;animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.scrollcue{position:absolute;left:clamp(20px,5vw,72px);bottom:26px;font-weight:600;font-size:.9rem;display:flex;align-items:center;gap:10px;opacity:.85}
+.scrollcue i{width:2px;height:36px;background:currentColor;animation:cue 1.8s ease-in-out infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .pics{min-height:62vh}.hero .pics .small{left:20px;bottom:-30px;width:46%}.hero .badge{top:auto;bottom:20px;width:96px;height:96px;font-size:.8rem}.scrollcue{display:none}}
+</style>
+<section class="hero" id="top">
+  <div class="copy">
+    <div class="eyebrow">Order of Urban Vision · Aotearoa</div>
+    <h1 aria-label="Joining Jesus in the neighbourhood">
+      <span class="w"><span style="--i:0">Joining</span></span> <span class="w"><span style="--i:1">Jesus</span></span>
+      <em><span class="w"><span style="--i:2">in the</span></span> <span class="w"><span style="--i:3">neighbourhood</span></span></em>
+    </h1>
+    <p>A movement of people who relocate — to live, pray, and give our best alongside those at the edge.</p>
+    <div class="cta">
+      <a class="btn solid" href="#paths"><span>Find your way in</span> <span class="arr">→</span></a>
+      <a class="btn" href="#kaupapa"><span>Our kaupapa</span></a>
+    </div>
+    <div class="scrollcue" aria-hidden="true"><i></i>Scroll</div>
+  </div>
+  <div class="pics">
+    <div class="big"><img src="img/hui.webp" alt="Sunrise over still water, reeds in the foreground and bush along the far shore" data-speed=".18" fetchpriority="high"></div>
+    <div class="small"><img src="img/ngatiawa.webp" alt="A room full of people of all ages gathered under bunting at Ngatiawa, musicians leading at the front"></div>
+    <div class="badge" aria-hidden="true">Nau mai,<br>haere mai</div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<style>
+.marq{background:var(--deep);color:var(--on-deep);padding:22px 0;overflow:hidden;white-space:nowrap;transition:background .5s}
+.marq div{display:inline-flex;gap:48px;animation:slide 38s linear infinite;padding-right:48px;font-family:Fraunces,serif;font-size:clamp(1.3rem,1rem + 1.2vw,2.1rem);font-style:italic}
+.marq span{display:inline-flex;align-items:center;gap:48px}.marq span::after{content:"";width:14px;height:14px;border-radius:50%;background:var(--accent)}
+.marq:hover div{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-100%)}}
+</style>
+<div class="marq" aria-label="Welcome to the stretchy whānau. An apostolic order. Not a programme, not a social service. A movement.">
+  <div aria-hidden="true"><span>Welcome to the stretchy whānau</span><span>An apostolic order</span><span>Not a programme</span><span>Not a social service</span><span>A movement</span><span>Kanohi ki te kanohi</span><span>Milk-sharing distance</span></div><div aria-hidden="true"><span>Welcome to the stretchy whānau</span><span>An apostolic order</span><span>Not a programme</span><span>Not a social service</span><span>A movement</span><span>Kanohi ki te kanohi</span><span>Milk-sharing distance</span></div>
+</div>
+
+<!-- ============ PATHWAYS ============ -->
+<style>
+.paths{padding:clamp(80px,10vw,140px) 0}
+.paths header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:48px}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.door{position:relative;border-radius:28px;padding:32px 28px 28px;min-height:400px;display:flex;flex-direction:column;text-decoration:none;overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;--mx:50%;--my:50%}
+.door::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx) var(--my),rgba(255,255,255,.22),transparent 45%);opacity:0;transition:opacity .4s;pointer-events:none}
+.door:hover{transform:translateY(-8px);box-shadow:0 30px 60px -20px rgba(0,0,0,.4)}.door:hover::before{opacity:1}
+.door:nth-child(1){background:var(--brand);color:var(--on-brand)}.door:nth-child(2){background:var(--support);color:var(--on-support)}.door:nth-child(3){background:var(--deep);color:var(--on-deep)}
+.door .q{font-weight:700;opacity:.85;margin-bottom:auto}
+.door h3{font-size:clamp(1.8rem,1.4rem + 1.2vw,2.5rem);margin:1.4em 0 .4em}
+.door p{opacity:.92}
+.door .go{margin-top:12px;font-weight:700;display:flex;align-items:center;gap:8px}
+.door .go b{width:44px;height:44px;border-radius:50%;border:2px solid currentColor;display:grid;place-items:center;transition:transform .4s,background .4s}
+.door:hover .go b{transform:rotate(-45deg);background:var(--accent);border-color:var(--accent);color:#1a1209}
+.door .num{position:absolute;right:-10px;top:-30px;font-family:Fraunces,serif;font-size:11rem;font-style:italic;opacity:.12;line-height:1;pointer-events:none}
+@media(max-width:860px){.paths header,.doors{grid-template-columns:1fr}.door{min-height:0}}
+</style>
+<section class="paths" id="paths">
+  <div class="wrap">
+    <header class="rv">
+      <div><div class="kicker">Where are you at?</div><h2>Three doors into the same whānau.</h2></div>
+      <p class="lede">Some people arrive curious. Some arrive ready to move in. Some are just tired of doing faith alone, and want to find people living it out at the edges. Start wherever you are — every door ends at a shared table.</p>
+    </header>
+    <div class="doors">
+      <a class="door rv glow" href="#kaupapa"><span class="num" aria-hidden="true">i</span><span class="q">I'm curious</span><h3>Find out more</h3><p>Read what holds us together — three strands, seven textures, one Jesus — and see where our teams live.</p><span class="go"><b><span>→</span></b> Start with our kaupapa</span></a>
+      <a class="door rv glow" href="#journey" style="transition-delay:.1s"><span class="num" aria-hidden="true">ii</span><span class="q">I'm ready to join</span><h3>Catch it, live it, own it</h3><p>A three-year formation journey. It begins with "come and see" — a visit, a meal, a look at the life up close.</p><span class="go"><b><span>→</span></b> See the journey</span></a>
+      <a class="door rv glow" href="#connect" style="transition-delay:.2s"><span class="num" aria-hidden="true">iii</span><span class="q">I'm looking for community on the edges</span><h3>Come and belong</h3><p>Pray with us, share a meal with a team, or come and rest at the monastery. Tell us where you are and we'll help you find people near you.</p><span class="go"><b><span>→</span></b> Get in touch</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KAUPAPA ============ -->
+<style>
+.kau{background:var(--bg2);padding:clamp(80px,10vw,140px) 0;transition:background .5s}
+.kau .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,90px)}
+.kau .side{position:sticky;top:110px;align-self:start}
+.kau .braidbird{--m:url(img/brand/braid-bird.png);width:100%;aspect-ratio:1400/298;color:var(--ink);margin:26px 0 0}
+.strand{border-radius:28px;padding:34px;margin-bottom:22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;background:var(--bg);box-shadow:0 1px 0 color-mix(in srgb,var(--ink) 10%,transparent);transition:transform .4s,box-shadow .4s}
+.strand:hover{transform:translateX(8px);box-shadow:-8px 0 0 var(--c)}
+.strand .dot{width:64px;height:64px;border-radius:50%;background:var(--c);display:grid;place-items:center;color:var(--oc)}
+.strand .dot .mask{width:38px;height:38px}
+.strand .reo{font-family:Fraunces,serif;font-style:italic;color:var(--muted);margin-bottom:.6em;font-size:1.1rem}
+.strand p{margin:0}
+@media(max-width:860px){.kau .wrap{grid-template-columns:1fr}.kau .side{position:static}.strand{grid-template-columns:1fr;padding:26px}}
+</style>
+<section class="kau" id="kaupapa">
+  <div class="wrap">
+    <div class="side rv">
+      <div class="kicker">Our kaupapa</div>
+      <h2>Three strands. One strong rope.</h2>
+      <p class="lede">Like a strong rope, these strands form the core of Urban Vision. Pull one out and the whole thing frays; braid them together and they hold a life — and a neighbourhood — together.</p>
+      <span class="mask braidbird" role="img" aria-label="A bird weaving three strands into a braided rope"></span>
+    </div>
+    <div>
+      <article class="strand rv" style="--c:var(--brand);--oc:var(--on-brand)"><div class="dot"><span class="mask" style="--m:url(img/textures/spirituality.png)" aria-hidden="true"></span></div><div><h3>Passionate Jesus faith</h3><div class="reo">Te Whakapono Pū ki te Karaiti</div><p>Jesus is our centre. Through scripture, Spirit-empowered prayer, and cross-shaped humility, we seek deep intimacy with the One already at work in our streets.</p></div></article>
+      <article class="strand rv" style="--c:var(--support);--oc:var(--on-support)"><div class="dot"><span class="mask" style="--m:url(img/textures/stretchy-whanau.png)" aria-hidden="true"></span></div><div><h3>Communities of deep belonging</h3><div class="reo">Ngā Hapori Whakapiripiri</div><p>We live in "milk-sharing distance." Discipleship happens kanohi ki te kanohi — face to face — in tight-knit teams sharing meals, chores, and our whole selves.</p></div></article>
+      <article class="strand rv" style="--c:var(--accent);--oc:#1a1209"><div class="dot"><span class="mask" style="--m:url(img/textures/justice.png)" aria-hidden="true"></span></div><div><h3>Giving our best on the edge</h3><div class="reo">Te Whakapau Kaha ki te Hunga Rawakore</div><p>We join Jesus among the marginalised. This isn't charity — it's friendship. We share our homes, our time, and our lives, pursuing God's loving justice until every captive is set free.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JESUS-CENTRED ============ -->
+<style>
+.jesus{background:var(--deep);color:var(--on-deep);padding:clamp(80px,10vw,140px) 0;overflow:hidden;transition:background .5s}
+.jesus .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.jesus .kicker{color:var(--accent)}
+.jesus .lede{color:inherit;opacity:.85}
+.jpics{position:relative;aspect-ratio:4/5}
+.jpics figure{margin:0;position:absolute;border-radius:24px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);transition:transform .6s cubic-bezier(.2,.8,.2,1),z-index 0s .3s}
+.jpics figure img{width:100%;height:100%;object-fit:cover}
+.jpics .a{inset:0 28% 12% 0;transform:rotate(-3deg)}
+.jpics .b{inset:30% 0 0 38%;transform:rotate(4deg);border:6px solid var(--deep)}
+.jpics figure:hover{transform:rotate(0) scale(1.03);z-index:2}
+.rhythm{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:2px}
+.rhythm li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;padding:18px 0;border-top:1px solid color-mix(in srgb,var(--on-deep) 22%,transparent)}
+.rhythm .mask{width:40px;height:40px;color:var(--accent);margin-top:4px}
+.rhythm b{display:block;font-family:Fraunces,serif;font-size:1.3rem;font-weight:600}
+.rhythm span{opacity:.82}
+@media(max-width:860px){.jesus .wrap{grid-template-columns:1fr}.jpics{max-width:520px}}
+</style>
+<section class="jesus" id="jesus">
+  <div class="wrap">
+    <div class="jpics rv">
+      <figure class="a"><img src="img/candle.webp" alt="A lit candle beside a carved wooden cross and smooth prayer stones" loading="lazy"></figure>
+      <figure class="b"><img src="img/protest.webp" alt="Linocut of hands folded in prayer with the words Prayer as Protest" loading="lazy"></figure>
+    </div>
+    <div class="rv">
+      <div class="kicker">Jesus-centred</div>
+      <h2>Everything starts with Jesus.</h2>
+      <p class="lede">We don't move into a neighbourhood to bring God there. We move because Jesus is already there — among the overlooked, the newly arrived, the struggling — and we want to be where he is.</p>
+      <p>So prayer isn't an extra; it's the root system. It's what keeps hospitality from becoming burnout and justice from becoming anger. The life is simple, and it's not easy — which is exactly why it has to be held by grace.</p>
+      <ul class="rhythm">
+        <li><span class="mask" style="--m:url(img/textures/spirituality.png)" aria-hidden="true"></span><div><b>Word and Spirit</b><span>Scripture read together and Spirit-empowered prayer, shaping how we live on the street.</span></div></li>
+        <li><span class="mask" style="--m:url(img/textures/discipleship.png)" aria-hidden="true"></span><div><b>Cross-shaped humility</b><span>Following a Jesus who came down, not up. We arrive as neighbours and learners, not experts.</span></div></li>
+        <li><span class="mask" style="--m:url(img/textures/justice.png)" aria-hidden="true"></span><div><b>Prayer as protest</b><span>Praying for our streets is also refusing to accept that things must stay as they are.</span></div></li>
+        <li><span class="mask" style="--m:url(img/textures/kingdom-dreams.png)" aria-hidden="true"></span><div><b>Kingdom dreaming</b><span>Imagining God's kingdom breaking into our streets — and making room for it.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEXTURES ============ -->
+<style>
+.tex{padding:clamp(80px,10vw,140px) 0}
+.tex header{text-align:center;max-width:760px;margin:0 auto 56px}.tex header p{margin-inline:auto}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.tcard{perspective:1200px;min-height:290px;cursor:pointer;border:0;padding:0;background:none;font:inherit;color:inherit;text-align:left}
+.tin{position:relative;width:100%;height:100%;min-height:290px;transition:transform .8s cubic-bezier(.3,.9,.3,1);transform-style:preserve-3d}
+.tcard:hover .tin,.tcard:focus-visible .tin,.tcard[aria-pressed=true] .tin{transform:rotateY(180deg)}
+.tf,.tb{position:absolute;inset:0;border-radius:24px;padding:28px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
+.tf{background:var(--bg2);transition:background .5s}
+.tf .mask{width:84px;height:84px;color:var(--c);margin-bottom:auto;transition:transform .5s}
+.tcard:hover .tf .mask{transform:scale(1.1) rotate(-6deg)}
+.tf h3{margin:18px 0 4px}.tf .r{font-family:Fraunces,serif;font-style:italic;color:var(--muted)}
+.tf small{margin-top:10px;color:var(--muted);font-size:.85rem}
+.tb{background:var(--c);color:var(--oc);transform:rotateY(180deg);justify-content:center}
+.tb b{font-family:Fraunces,serif;font-size:1.3rem;margin-bottom:10px}.tb p{margin:0;font-size:1rem}
+.tgrid .tcard:nth-child(3n+1){--c:var(--brand);--oc:var(--on-brand)}.tgrid .tcard:nth-child(3n+2){--c:var(--support);--oc:var(--on-support)}.tgrid .tcard:nth-child(3n){--c:var(--deep);--oc:var(--on-deep)}
+.woven{margin-top:56px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center}
+.woven>span{font-weight:700;margin-right:6px}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;background:var(--accent);color:#1a1209;font-weight:700}
+.pill .mask{width:26px;height:26px}
+</style>
+<section class="tex" id="textures">
+  <div class="wrap">
+    <header class="rv">
+      <div class="kicker">How we live</div>
+      <h2>The seven textures of Urban Vision</h2>
+      <p class="lede">The strands are what we hold. The textures are what that looks like on a Tuesday — the feel of an ordinary week. Hover or tap a card to turn it over.</p>
+    </header>
+    <div class="tgrid" id="tgrid"></div>
+    <div class="woven rv"><span>Woven through every one:</span><span class="pill"><span class="mask" style="--m:url(img/textures/spirituality.png)" aria-hidden="true"></span>Word &amp; Spirit</span><span class="pill"><span class="mask" style="--m:url(img/textures/justice.png)" aria-hidden="true"></span>Justice-seeking</span><span class="pill"><span class="mask" style="--m:url(img/textures/kingdom-dreams.png)" aria-hidden="true"></span>Kingdom dreaming</span></div>
+  </div>
+</section>
+
+<!-- ============ LIFE TOGETHER (horizontal) ============ -->
+<style>
+.life{background:var(--support);color:var(--on-support);transition:background .5s}
+.life .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.life .head{padding:0 clamp(20px,5vw,72px);margin-bottom:28px;display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.life .head h2{margin:0}.life .head p{margin:0;opacity:.9;max-width:42ch}
+.track{display:flex;gap:22px;padding:0 clamp(20px,5vw,72px);will-change:transform}
+.slide{flex:none;width:min(440px,78vw);height:min(56vh,520px);border-radius:28px;overflow:hidden;position:relative;margin:0}
+.slide img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.slide:hover img{transform:scale(1.07)}
+.slide figcaption{position:absolute;inset:auto 0 0;padding:60px 22px 20px;background:linear-gradient(transparent,rgba(0,0,0,.78));color:#fff}
+.slide figcaption b{display:block;font-family:Fraunces,serif;font-size:1.4rem}
+.slide.text{background:var(--bg);color:var(--ink);padding:34px;display:flex;flex-direction:column;justify-content:space-between}
+.slide.text q{font-family:Fraunces,serif;font-size:clamp(1.6rem,1.3rem + 1vw,2.3rem);line-height:1.15;quotes:"“" "”"}
+.slide.text.alt{background:var(--accent);color:#1a1209}
+.life.flat .pin{position:static;height:auto;padding:80px 0}.life.flat .track{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.life.flat .slide{scroll-snap-align:start}
+</style>
+<section class="life" id="life">
+  <div class="pin">
+    <div class="head"><h2>Life together, up close.</h2><p>Shared meals, open doors, waiting-room friendships, early mornings by the river. Not a programme — a way of life.</p></div>
+    <div class="track" id="track">
+      <figure class="slide"><img src="img/ngatiawa.webp" alt="People of all ages crowded into a bunting-strung room, singing together" loading="lazy"><figcaption><b>The stretchy whānau</b>Gathered at Ngatiawa — kids, elders, musicians, newcomers.</figcaption></figure>
+      <div class="slide text"><q>Friendship over programmes, always.</q><span>One of our seven textures</span></div>
+      <figure class="slide"><img src="img/hero.webp" alt="Still water at dawn with native bush and low hills" loading="lazy"><figcaption><b>A thin place</b>The Reikorangi Valley, home of our mother house.</figcaption></figure>
+      <figure class="slide"><img src="img/candle.webp" alt="Candle, cross and prayer stones" loading="lazy"><figcaption><b>Held in prayer</b>Every team keeps rhythms of prayer and rest.</figcaption></figure>
+      <div class="slide text alt"><q>We live in milk-sharing distance.</q><span>Close enough to borrow, close enough to notice</span></div>
+      <figure class="slide"><img src="img/hui.webp" alt="Orange sunrise over a lake fringed with reeds" loading="lazy"><figcaption><b>Sunrise hui</b>Beginning the day together, facing the light.</figcaption></figure>
+      <figure class="slide"><img src="img/protest.webp" alt="Linocut: Prayer as Protest" loading="lazy"><figcaption><b>Prayer as protest</b>Faith that stands alongside its neighbours.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLACES ============ -->
+<style>
+.places{padding:clamp(80px,10vw,140px) 0}
+.places header{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:end;margin-bottom:44px}
+.stats{display:flex;gap:clamp(20px,4vw,56px);flex-wrap:wrap}
+.stats div{font-weight:600;color:var(--muted)}.stats b{display:block;font-family:Fraunces,serif;font-size:clamp(2.6rem,2rem + 2vw,4rem);color:var(--brand);line-height:1}
+.pgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.mother{grid-column:span 2;grid-row:span 2;position:relative;border-radius:28px;overflow:hidden;min-height:460px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:34px}
+.mother img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.8,.2,1);z-index:-1}
+.mother::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(0,0,0,.82));z-index:-1}
+.mother{isolation:isolate}.mother:hover img{transform:scale(1.06)}
+.mother .tag{align-self:flex-start;background:var(--accent);color:#1a1209;font-weight:700;padding:6px 14px;border-radius:999px;margin-bottom:auto}
+.mother h3{font-size:clamp(2rem,1.5rem + 2vw,3.2rem)}.mother p{max-width:46ch}
+.mother a{color:#fff;font-weight:700}
+.place{border-radius:24px;padding:26px;background:var(--bg2);position:relative;overflow:hidden;transition:background .4s,color .4s,transform .4s}
+.place::before{content:"";position:absolute;inset:auto -30% -60% auto;width:200px;height:200px;border-radius:50%;background:var(--brand);opacity:.1;transition:transform .6s}
+.place:hover{background:var(--brand);color:var(--on-brand);transform:translateY(-6px)}.place:hover::before{transform:scale(3);opacity:.15}
+.place .sub{font-weight:700;font-size:.9rem;opacity:.75;margin-bottom:10px}
+.place p{margin:0}
+@media(max-width:960px){.places header{grid-template-columns:1fr}.pgrid{grid-template-columns:1fr 1fr}.mother{grid-column:1/-1;grid-row:auto}}
+@media(max-width:600px){.pgrid{grid-template-columns:1fr}}
+</style>
+<section class="places" id="places">
+  <div class="wrap">
+    <header class="rv">
+      <div><div class="kicker">Tauwāhi · Where we are</div><h2>A North Island whānau.</h2></div>
+      <div class="stats"><div><b data-count="6">6</b>places</div><div><b data-count="3">3</b>strands</div><div><b data-count="7">7</b>textures</div></div>
+    </header>
+    <div class="pgrid">
+      <article class="mother rv"><img src="img/hero.webp" alt="Dawn over water in the Reikorangi Valley" loading="lazy"><span class="tag">Mother house</span><div class="sub">Reikorangi Valley</div><h3>Ngatiawa River Monastery</h3><p>Our mother house. A thin place of prayer and radical hospitality nestled in the valley — the heartbeat of the whole movement.</p><a href="#visit">Plan a visit →</a></article>
+      <div id="plist" style="display:contents"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<style>
+.journey{background:var(--bg2);padding:clamp(80px,10vw,140px) 0;transition:background .5s}
+.journey header{max-width:760px;margin-bottom:60px}
+.steps{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.line{position:absolute;left:0;right:0;top:34px;height:4px;background:color-mix(in srgb,var(--ink) 14%,transparent);border-radius:4px}
+.line i{display:block;height:100%;width:100%;background:var(--brand);transform-origin:left;transform:scaleX(var(--p,0));border-radius:4px}
+.step{position:relative;padding-top:90px}
+.step .knot{position:absolute;top:0;left:0;width:72px;height:72px;border-radius:50%;background:var(--bg);border:4px solid color-mix(in srgb,var(--ink) 14%,transparent);display:grid;place-items:center;font-family:Fraunces,serif;font-weight:700;font-size:1.4rem;transition:background .5s,border-color .5s,color .5s,transform .5s}
+.step.lit .knot{background:var(--brand);border-color:var(--brand);color:var(--on-brand);transform:scale(1.08)}
+.step .when{font-weight:700;color:var(--brand)}
+.step h3{font-size:clamp(1.9rem,1.5rem + 1.4vw,2.8rem);margin:.2em 0 .3em}
+.step ul{padding-left:1.1em;margin:0;color:var(--muted)}.step li{margin-bottom:.35em}
+@media(max-width:860px){.steps{grid-template-columns:1fr;gap:40px}.line{left:34px;right:auto;top:0;bottom:0;width:4px;height:auto}.line i{transform:scaleY(var(--p,0));transform-origin:top}.step{padding:0 0 0 100px}}
+</style>
+<section class="journey" id="journey">
+  <div class="wrap">
+    <header class="rv">
+      <div class="kicker">Whakapā mai · Join us</div>
+      <h2>Ready for a different way of living?</h2>
+      <p class="lede">Our three-year formation process — Catch it, Live it, Own it — is a journey of becoming. Nobody is rushed. Each step is a real step, and each one is taken with others.</p>
+    </header>
+    <div class="steps" id="steps">
+      <div class="line" aria-hidden="true"><i id="linefill"></i></div>
+      <div class="step rv"><div class="knot">1</div><div class="when">Come and see</div><h3>Catch it</h3><p>Visit a team, share a meal, experience the life up close before committing.</p><ul><li>Get in touch and we'll connect you with a team</li><li>Share a meal, join a gathering, ask your questions</li><li>Or begin with a stay at the monastery</li></ul></div>
+      <div class="step rv" style="transition-delay:.1s"><div class="knot">2</div><div class="when">Move in</div><h3>Live it</h3><p>Join a community team and begin living the three strands in the daily rhythm of life.</p><ul><li>Relocate into a neighbourhood alongside a team</li><li>Share meals, chores, prayer and your whole self</li><li>Grow through intentional discipleship</li></ul></div>
+      <div class="step rv" style="transition-delay:.2s"><div class="knot">3</div><div class="when">Take the covenant</div><h3>Own it</h3><p>Become a full member of the Order and help plant the vision in new places.</p><ul><li>Make the covenant as a member of the Order</li><li>Carry the kaupapa into new neighbourhoods</li><li>Help others catch it in turn</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MONASTERY ============ -->
+<style>
+.visit{position:relative;min-height:80svh;display:grid;align-items:center;color:#fff;overflow:hidden;isolation:isolate}
+.visit img{position:absolute;inset:-10% 0;width:100%;height:120%;object-fit:cover;z-index:-2}
+.visit::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.3));z-index:-1}
+.visit .box{max-width:620px;padding:100px 0}
+.visit .kicker{color:var(--accent)}
+.visit p{font-size:1.2rem}
+.visit .btn.solid{background:#fff;color:#111;border-color:#fff}
+.visit small{display:block;margin-top:14px;opacity:.8}
+</style>
+<section class="visit" id="visit">
+  <img src="img/hui.webp" alt="" data-speed=".12" loading="lazy">
+  <div class="wrap"><div class="box rv">
+    <div class="kicker">Ngatiawa River Monastery</div>
+    <h2>Come and be held.</h2>
+    <p>Ngatiawa River Monastery welcomes guests. Come and be held in a thin place of rest and prayer — for a day, a retreat, or the first step of your own journey with us.</p>
+    <a class="btn solid" href="mailto:ngatiawabookings@gmail.com?subject=Visiting%20Ngatiawa"><span>Email the monastery</span> <span class="arr">→</span></a>
+    <small>ngatiawabookings@gmail.com</small>
+  </div></div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<style>
+.faq{padding:clamp(80px,10vw,140px) 0}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px)}
+details{border-top:2px solid color-mix(in srgb,var(--ink) 14%,transparent);padding:4px 0}
+details:last-child{border-bottom:2px solid color-mix(in srgb,var(--ink) 14%,transparent)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px;font-family:Fraunces,serif;font-size:clamp(1.2rem,1.1rem + .5vw,1.5rem);font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;width:40px;height:40px;border-radius:50%;background:var(--bg2);display:grid;place-items:center;font-family:'Public Sans',sans-serif;transition:transform .35s,background .35s,color .35s}
+details[open] summary::after{transform:rotate(45deg);background:var(--brand);color:var(--on-brand)}
+summary:hover{color:var(--brand)}
+details .ans{overflow:hidden;color:var(--muted)}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr}}
+</style>
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="rv"><div class="kicker">Is this for me?</div><h2>Good questions to start with.</h2><p class="lede">If yours isn't here, ask us. Most of these conversations start over a cup of tea.</p></div>
+    <div class="rv">
+      <details><summary>Is Urban Vision a church programme or a charity?</summary><div class="ans"><p>Neither. We're an apostolic order of Te Hāhi Mihinare — the Anglican Church of Aotearoa, New Zealand &amp; Polynesia. Not a programme, not a social service: a movement of people who share life with their neighbours as friends.</p></div></details>
+      <details><summary>What does "relocate" actually mean?</summary><div class="ans"><p>It means choosing to live in a neighbourhood at the edge, close to a team, rather than commuting in to help. We live in "milk-sharing distance" — close enough that life naturally overlaps.</p></div></details>
+      <details><summary>How do I start?</summary><div class="ans"><p>With "Catch it": come and see. Get in touch, visit a team, share a meal and experience the life up close before committing to anything.</p></div></details>
+      <details><summary>Can I visit without joining?</summary><div class="ans"><p>Yes. Ngatiawa River Monastery welcomes guests for rest and prayer. Email the monastery to arrange a stay.</p></div></details>
+      <details><summary>Where are the teams?</summary><div class="ans"><p>Across the North Island: the monastery in the Reikorangi Valley, Wellington, Porirua, Whanganui, Horowhenua &amp; Wairarapa, and Auckland.</p></div></details>
+      <details><summary>How long is formation?</summary><div class="ans"><p>Three years, in three movements — Catch it, Live it, Own it — ending with the covenant and full membership of the Order.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONNECT ============ -->
+<style>
+.connect{background:var(--brand);color:var(--on-brand);padding:clamp(80px,10vw,140px) 0;transition:background .5s,color .5s}
+.connect .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,90px)}
+.person{display:flex;gap:18px;align-items:center;margin-top:28px;padding:18px;border-radius:20px;background:color-mix(in srgb,var(--on-brand) 12%,transparent)}
+.person .mask{--m:url(img/brand/bird.png);width:60px;height:56px;flex:none}
+.person b{display:block;font-family:Fraunces,serif;font-size:1.3rem}
+form{background:var(--bg);color:var(--ink);border-radius:28px;padding:clamp(22px,4vw,40px);display:grid;gap:18px;box-shadow:0 40px 80px -30px rgba(0,0,0,.45)}
+label{font-weight:700;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 14px;border-radius:14px;border:2px solid color-mix(in srgb,var(--ink) 25%,transparent);background:var(--bg);color:var(--ink);transition:border-color .3s}
+input:focus,select:focus,textarea:focus{border-color:var(--brand);outline:none}
+fieldset{border:0;padding:0;margin:0}legend{font-weight:700;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{font-weight:600;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:999px;background:var(--bg2);cursor:pointer;transition:background .3s,color .3s}
+.chips input{min-height:0;width:18px;height:18px;accent-color:var(--brand)}
+.chips label:has(input:checked){background:var(--brand);color:var(--on-brand)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#sent{display:none;padding:14px;border-radius:14px;background:var(--bg2)}
+@media(max-width:860px){.connect .wrap,.two{grid-template-columns:1fr}}
+</style>
+<section class="connect" id="connect">
+  <div class="wrap">
+    <div class="rv">
+      <div class="kicker" style="color:inherit;opacity:.85">Whakapā mai · Get in touch</div>
+      <h2>Start a conversation about where you might belong.</h2>
+      <p class="lede" style="color:inherit;opacity:.9">Whether you want to find out more, join a team, or find Christian community out on the edges — tell us a little about yourself and we'll be in touch.</p>
+      <div class="person"><span class="mask" aria-hidden="true"></span><div><b>Stu McCann</b>Order Leader · Urban Vision<br><a href="mailto:stuart@urbanvision.org.nz">stuart@urbanvision.org.nz</a></div></div>
+    </div>
+    <form id="form" class="rv" novalidate>
+      <div class="two">
+        <label>Your name<input name="name" id="f-name" autocomplete="name" required></label>
+        <label>Email<input name="email" id="f-email" type="email" autocomplete="email" required></label>
+      </div>
+      <fieldset><legend>I'm interested in…</legend>
+        <div class="chips">
+          <label><input type="checkbox" name="i" value="Finding out more">Finding out more</label>
+          <label><input type="checkbox" name="i" value="Joining a team">Joining a team</label>
+          <label><input type="checkbox" name="i" value="Christian community on the edges">Community on the edges</label>
+          <label><input type="checkbox" name="i" value="Visiting the monastery">Visiting the monastery</label>
+        </div>
+      </fieldset>
+      <label>Nearest place<select name="place" id="f-place"><option value="">Not sure yet</option><option>Ngatiawa / Reikorangi Valley</option><option>Wellington</option><option>Porirua</option><option>Whanganui</option><option>Horowhenua &amp; Wairarapa</option><option>Auckland</option><option>Somewhere else</option></select></label>
+      <label>Anything you'd like us to know?<textarea name="msg" id="f-msg" rows="4"></textarea></label>
+      <button class="btn solid" type="submit"><span>Send to Stu</span> <span class="arr">→</span></button>
+      <p id="sent" role="status">Your email app should open with your message ready to send. If it doesn't, write to <b>stuart@urbanvision.org.nz</b>.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<style>
+footer{background:var(--deep);color:var(--on-deep);padding:70px 0 40px;transition:background .5s}
+footer .lock{--m:url(img/brand/logo.png);width:min(760px,100%);aspect-ratio:1531/192;color:var(--on-deep);margin-bottom:40px}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer a{text-decoration:none;opacity:.85}footer a:hover{opacity:1;text-decoration:underline}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+footer .fs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+footer .fs button{width:36px;height:36px;border-radius:50%;border:2px solid var(--on-deep);cursor:pointer}
+footer .fine{margin-top:50px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--on-deep) 20%,transparent);opacity:.7;font-size:.9rem;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+</style>
+<footer>
+  <div class="wrap">
+    <span class="mask lock" role="img" aria-label="Urban Vision NZ"></span>
+    <div class="cols">
+      <div><p><b>Joining Jesus in the neighbourhood.</b><br>An apostolic order of Te Hāhi Mihinare — Anglican Church of Aotearoa, New Zealand &amp; Polynesia.</p>
+        <div>Colour scheme</div><div class="fs" id="fs"></div></div>
+      <ul><li><a href="#kaupapa">Kaupapa</a></li><li><a href="#textures">Textures</a></li><li><a href="#places">Where we are</a></li><li><a href="#journey">Join us</a></li></ul>
+      <ul><li><a href="mailto:stuart@urbanvision.org.nz">stuart@urbanvision.org.nz</a></li><li><a href="mailto:ngatiawabookings@gmail.com">ngatiawabookings@gmail.com</a></li><li>Ngatiawa River Monastery<br>Reikorangi Valley</li></ul>
+    </div>
+    <div class="fine"><span>© Urban Vision Aotearoa</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const root=document.documentElement;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---- Colour schemes ---- */
+const schemes=[
+ {id:'pohutukawa',name:'Pōhutukawa',c:['#c4122f','#0f5c4d','#ffb81c']},
+ {id:'moana',name:'Moana',c:['#006d9c','#0a7f78','#ff7043']},
+ {id:'kowhai',name:'Kōwhai',c:['#f2b705','#1d4e89','#e4364b']},
+ {id:'pounamu',name:'Pounamu',c:['#11795a','#b8400f','#f5c542']},
+ {id:'rangi',name:'Rangi',c:['#6b2fa0','#d1495b','#ffc857']},
+ {id:'whenua',name:'Whenua',c:['#9a4a30','#3f5a38','#d4a843']},
+ {id:'po',name:'Pō (night)',c:['#ff6b4a','#3fb8a5','#14110f']}
+];
+const sw=s=>`conic-gradient(${s.c[0]} 0 40%,${s.c[1]} 0 75%,${s.c[2]} 0)`;
+$('#schemes').innerHTML=schemes.map(s=>`<button type="button" data-s="${s.id}" aria-pressed="false"><b style="background:${sw(s)}"></b>${s.name}</button>`).join('');
+$('#fs').innerHTML=schemes.map(s=>`<button type="button" data-s="${s.id}" aria-label="${s.name}" title="${s.name}" style="background:${sw(s)}"></button>`).join('');
+function setScheme(id,save){
+  root.dataset.scheme=id;
+  $$('#schemes button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===id));
+  if(save){try{localStorage.setItem('uv-scheme',id)}catch(e){}}
+}
+let saved=null;try{saved=localStorage.getItem('uv-scheme')}catch(e){}
+const wantsDark=root.dataset.theme==='dark'||(!root.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);
+setScheme(saved&&schemes.some(s=>s.id===saved)?saved:(wantsDark?'po':'pohutukawa'),false);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b)setScheme(b.dataset.s,true)});
+const pal=$('#palette'),swb=$('#swbtn');
+swb.addEventListener('click',e=>{e.stopPropagation();const o=pal.classList.toggle('open');swb.setAttribute('aria-expanded',o)});
+document.addEventListener('click',e=>{if(!e.target.closest('#palette,#swbtn')){pal.classList.remove('open');swb.setAttribute('aria-expanded','false')}});
+
+/* ---- Mobile menu ---- */
+const links=$('#links'),menu=$('#menu');
+menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){pal.classList.remove('open');links.classList.remove('open')}});
+
+/* ---- Textures ---- */
+const tex=[
+ ['Hospitable','Manaakitanga','manaakitanga','Generous with bed spaces and mealtimes','Our homes are open. A spare bed, an extra chair at dinner, the kettle always on — hospitality is the front door of the gospel.'],
+ ['Incarnational','Kanohi ki te kanohi','neighbourhood','Physically present in the neighbourhood','We don\'t visit the edge; we live there. Same streets, same bus stops, same school gates as our neighbours.'],
+ ['Bi-cultural','Te Tiriti o Waitangi','te-tiriti','Honouring Te Tiriti o Waitangi','We seek to live as Tiriti partners — learning te reo and tikanga, and walking alongside tangata whenua.'],
+ ['Bi-vocational','Mahi','vocation','Working as bakers, teachers, and artists','Most of us hold ordinary jobs. Our work is part of our mission, not a distraction from it.'],
+ ['Discipling','Ākonga','discipleship','Intentional growth in every season','Following Jesus together, on purpose — mentoring, learning, and being honest about where we\'re growing.'],
+ ['Relational','Whanaungatanga','stretchy-whanau','Friendship over programmes, always','People are never projects. We\'d rather know your name than run an event for you.'],
+ ['Sustaining','Rhythms of rest','simplicity','Rhythms of rest that keep us whole','Sabbath, retreat and simple living keep the life sustainable — so we can stay for the long haul.']
+];
+$('#tgrid').innerHTML=tex.map((t,i)=>`<button class="tcard rv" type="button" aria-pressed="false" style="transition-delay:${(i%4)*.06}s"><div class="tin"><div class="tf"><span class="mask" style="--m:url(img/textures/${t[2]}.png)" aria-hidden="true"></span><h3>${t[0]}</h3><div class="r">${t[1]}</div><small>${t[3]}</small></div><div class="tb"><b>${t[0]}</b><p>${t[4]}</p></div></div></button>`).join('');
+$('#tgrid').addEventListener('click',e=>{const c=e.target.closest('.tcard');if(c)c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true')});
+
+/* ---- Places ---- */
+const places=[
+ ['Wellington','Berhampore · Newtown · Strathmore','Where it all began. Presence in the inner city and actively re-planting the local church.'],
+ ['Porirua','Cannons Creek','Welcoming the newly arrived to these shores.'],
+ ['Whanganui','Castlecliff · Gonville','Neighbourhood rejuvenation.'],
+ ['Horowhenua & Wairarapa','Shannon · Featherston','Dreaming big with small towns through community-led development.'],
+ ['Auckland','Mt Roskill','Empowering "Roskill Champions" in one of Aotearoa\'s most ethnically diverse suburbs — neighbours leading neighbours.']
+];
+$('#plist').innerHTML=places.map(p=>`<article class="place rv"><div class="sub">${p[1]}</div><h3>${p[0].replace('&','&amp;')}</h3><p>${p[2]}</p></article>`).join('');
+
+/* ---- Reveal on scroll ---- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* ---- Counters ---- */
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const n=+e.target.dataset.count;if(reduce)return;let t0=null;const f=t=>{t0??=t;const p=Math.min((t-t0)/1200,1);e.target.textContent=Math.round(n*(1-(1-p)**3));if(p<1)requestAnimationFrame(f)};e.target.textContent='0';requestAnimationFrame(f)}),{threshold:.6});
+$$('[data-count]').forEach(el=>co.observe(el));
+
+/* ---- Card glow follows pointer ---- */
+$$('.glow').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+
+/* ---- Scroll-driven: progress bar, nav, parallax, horizontal gallery, journey line ---- */
+const bar=$('#bar'),nav=$('#nav'),life=$('#life'),track=$('#track'),steps=$('#steps'),fill=$('#linefill');
+const par=$$('[data-speed]');
+const navLinks=$$('#links a'),secs=navLinks.map(a=>$(a.getAttribute('href')));
+const horiz=()=>!reduce&&innerWidth>700;
+function sizeLife(){
+  if(horiz()){life.classList.remove('flat');life.style.height=(innerHeight+Math.max(0,track.scrollWidth-innerWidth+80))+'px'}
+  else{life.classList.add('flat');life.style.height='';track.style.transform=''}
+}
+let ticking=false;
+function onScroll(){
+  ticking=false;
+  const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  bar.style.transform=`scaleX(${h>0?y/h:0})`;
+  nav.classList.toggle('solidnav',y>40);
+  if(!reduce)par.forEach(el=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;el.style.transform=`translate3d(0,${(r.top+r.height/2-innerHeight/2)*-+el.dataset.speed}px,0)`});
+  if(horiz()){const r=life.getBoundingClientRect(),span=life.offsetHeight-innerHeight;const p=Math.min(Math.max(-r.top/span,0),1);track.style.transform=`translate3d(${-p*Math.max(0,track.scrollWidth-innerWidth+80)}px,0,0)`}
+  const sr=steps.getBoundingClientRect();const sp=Math.min(Math.max((innerHeight*.75-sr.top)/(sr.height),0),1);
+  fill.style.setProperty('--p',sp);
+  $$('.step').forEach((s,i)=>s.classList.toggle('lit',sp>=i/3+.02));
+  let cur=null;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<innerHeight*.4)cur=i});
+  navLinks.forEach((a,i)=>a.classList.toggle('on',i===cur));
+}
+addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(onScroll)}},{passive:true});
+addEventListener('resize',()=>{sizeLife();onScroll()});
+addEventListener('load',()=>{sizeLife();onScroll()});
+sizeLife();onScroll();
+
+/* ---- Enquiry form: opens an email to Stu ---- */
+$('#form').addEventListener('submit',e=>{
+  e.preventDefault();
+  const name=$('#f-name'),email=$('#f-email');
+  if(!name.value.trim()){name.focus();name.reportValidity();return}
+  if(!email.checkValidity()||!email.value){email.focus();email.reportValidity();return}
+  const ints=$$('.chips input:checked').map(i=>i.value).join(', ')||'Not specified';
+  const body=`Kia ora Stu,\n\nName: ${name.value}\nEmail: ${email.value}\nInterested in: ${ints}\nNearest place: ${$('#f-place').value||'Not sure yet'}\n\n${$('#f-msg').value}`;
+  $('#sent').style.display='block';
+  location.href=`mailto:stuart@urbanvision.org.nz?subject=${encodeURIComponent('Urban Vision enquiry from '+name.value)}&body=${encodeURIComponent(body)}`;
+});
+}
+</script>
+</body>
+</html>
