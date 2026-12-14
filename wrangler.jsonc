@@ -1,6 +1,6 @@
 {
   // Urban Vision one-page site — served as static assets by a Cloudflare Worker.
-  // Change "name" to match the Worker you created in the dashboard (e.g. "red-grass-96f3").
+  // Change "name" to match the Worker you created in the dashboard (currently "urbanvision-web").
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "urbanvision-web",
   "compatibility_date": "2026-12-01",
