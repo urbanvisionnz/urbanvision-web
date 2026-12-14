@@ -1,0 +1,11 @@
+{
+  // Urban Vision one-page site — served as static assets by a Cloudflare Worker.
+  // Change "name" to match the Worker you created in the dashboard (e.g. "red-grass-96f3").
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "urban-vision",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  }
+}
