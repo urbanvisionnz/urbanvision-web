@@ -22,7 +22,7 @@
 [data-scheme=whenua]{--bg:#f7f2e7;--bg2:#ece2cd;--ink:#2e2218;--muted:#6b5d4e;--brand:#9a4a30;--on-brand:#fff;--support:#3f5a38;--on-support:#fff;--accent:#d4a843;--deep:#1a1410;--on-deep:#f7f2e7;color-scheme:light}
 [data-scheme=po]{--bg:#14110f;--bg2:#211b17;--ink:#f6eee4;--muted:#c4b6a6;--brand:#ff6b4a;--on-brand:#1a0e0a;--support:#3fb8a5;--on-support:#07130f;--accent:#ffd166;--deep:#050403;--on-deep:#f6eee4;color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Fjalla One','Oswald','Arial Narrow',sans-serif;letter-spacing:.01em;font-synthesis:none;overflow-x:clip;transition:background .5s,color .5s}
 h1,h2,h3{font-weight:400;line-height:1.08;margin:0 0 .4em;letter-spacing:-.01em}
 h2{font-size:clamp(2.2rem,1.6rem + 3vw,4rem)}h3{font-size:clamp(1.35rem,1.2rem + .6vw,1.75rem)}
@@ -49,7 +49,7 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
 .nav:not(.solidnav){color:#fff;background:linear-gradient(rgba(0,0,0,.38),transparent)}.nav:not(.solidnav) .logo,.nav:not(.solidnav) .menu{color:#fff}.nav:not(.solidnav) .logo .mask{color:#fff}.nav:not(.solidnav) .links a::after{background:#fff}.nav:not(.solidnav) .swbtn{border-color:#fff}
 @media(max-width:960px){.nav .links{color:var(--ink)}}
 .nav .wrap{display:flex;align-items:center;gap:20px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:400;font-size:1.25rem}
+.logo{min-height:44px;display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:400;font-size:1.25rem}
 .logo .mask{--m:url(img/brand/bird.png);width:44px;height:40px;color:var(--brand)}
 .links{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-block:0}
 .links a{display:block;padding:10px 12px;border-radius:999px;text-decoration:none;font-weight:400;font-size:.95rem;position:relative}
@@ -112,7 +112,7 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
 .scrollcue{position:absolute;left:clamp(20px,5vw,72px);bottom:26px;font-weight:400;font-size:.9rem;display:flex;align-items:center;gap:10px;opacity:.85}
 .scrollcue i{width:2px;height:36px;background:currentColor;animation:cue 1.8s ease-in-out infinite;transform-origin:top}
 @keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(0);transform-origin:bottom}}
-@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .pics{min-height:62vh}.hero .pics .small{left:20px;bottom:-30px;width:46%}.hero .badge{top:auto;bottom:20px;width:96px;height:96px;font-size:.8rem}.scrollcue{display:none}}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.hero .pics{min-height:48vh}.hero .pics .small{left:20px;bottom:20px;width:46%}.hero .badge{top:auto;bottom:20px;width:104px;height:104px;font-size:.9rem}.scrollcue{display:none}}
 </style>
 <section class="hero" id="top">
   <div class="copy">
@@ -129,8 +129,8 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
     <div class="scrollcue" aria-hidden="true"><i></i>Scroll</div>
   </div>
   <div class="pics">
-    <div class="big"><img src="img/hui.webp" alt="Sunrise over still water, reeds in the foreground and bush along the far shore" data-speed=".18" fetchpriority="high"></div>
-    <div class="small"><img src="img/ngatiawa.webp" alt="A room full of people of all ages gathered under bunting at Ngatiawa, musicians leading at the front"></div>
+    <div class="big"><img src="img/hui.webp" srcset="img/hui-900.webp 900w, img/hui.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="Sunrise over still water, reeds in the foreground and bush along the far shore" data-speed=".18" fetchpriority="high"></div>
+    <div class="small"><img src="img/ngatiawa.webp" srcset="img/ngatiawa-900.webp 900w, img/ngatiawa.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="A room full of people of all ages gathered under bunting at Ngatiawa, musicians leading at the front"></div>
     <div class="badge" aria-hidden="true">Nau mai,<br>haere mai</div>
   </div>
 </section>
@@ -220,8 +220,8 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
 <section class="jesus" id="jesus">
   <div class="wrap">
     <div class="jpics rv">
-      <figure class="a"><img src="img/candle.webp" alt="A lit candle beside a carved wooden cross and smooth prayer stones" loading="lazy"></figure>
-      <figure class="b"><img src="img/protest.webp" alt="Linocut of hands folded in prayer with the words Prayer as Protest" loading="lazy"></figure>
+      <figure class="a"><img src="img/candle.webp" srcset="img/candle-900.webp 900w, img/candle.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="A lit candle beside a carved wooden cross and smooth prayer stones" loading="lazy"></figure>
+      <figure class="b"><img src="img/protest.webp" srcset="img/protest-900.webp 900w, img/protest.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="Linocut of hands folded in prayer with the words Prayer as Protest" loading="lazy"></figure>
     </div>
     <div class="rv">
       <div class="kicker">Jesus-centred</div>
@@ -241,11 +241,14 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
 <!-- ============ TEXTURES ============ -->
 <style>
 .tex{padding:clamp(80px,10vw,140px) 0}
+.tap{display:none}@media(hover:none){.hov{display:none}.tap{display:inline}}
 .tex header{text-align:center;max-width:760px;margin:0 auto 56px}.tex header p{margin-inline:auto}
 .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
 .tcard{perspective:1200px;min-height:290px;cursor:pointer;border:0;padding:0;background:none;font:inherit;color:inherit;text-align:left}
 .tin{position:relative;width:100%;height:100%;min-height:290px;transition:transform .8s cubic-bezier(.3,.9,.3,1);transform-style:preserve-3d}
-.tcard:hover .tin,.tcard:focus-visible .tin,.tcard[aria-pressed=true] .tin{transform:rotateY(180deg)}
+.tcard:focus-visible .tin,.tcard[aria-pressed=true] .tin{transform:rotateY(180deg)}
+@media(hover:hover){.tcard:hover .tin{transform:rotateY(180deg)}}
+
 .tf,.tb{position:absolute;inset:0;border-radius:24px;padding:28px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column}
 .tf{background:var(--bg2);transition:background .5s}
 .tf .mask{width:84px;height:84px;color:var(--c);margin-bottom:auto;transition:transform .5s}
@@ -259,13 +262,14 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
 .woven>span{font-weight:400;margin-right:6px}
 .pill{display:inline-flex;align-items:center;gap:10px;padding:10px 18px;border-radius:999px;background:var(--accent);color:#1a1209;font-weight:400}
 .pill .mask{width:26px;height:26px}
+@media(max-width:600px){.tgrid{grid-template-columns:1fr;gap:12px}.tcard,.tin{min-height:190px}.tf{display:grid!important;grid-template-columns:72px minmax(0,1fr);column-gap:16px;align-content:center;padding:22px}.tf .mask{grid-row:1/4;width:72px;height:72px;margin:0;align-self:center}.tf h3{margin:0 0 2px}.tf small{margin-top:6px}.tb{padding:22px}.tb p{font-size:.98rem}}
 </style>
 <section class="tex" id="textures">
   <div class="wrap">
     <header class="rv">
       <div class="kicker">How we live</div>
       <h2>The seven textures of Urban Vision</h2>
-      <p class="lede">The strands are what we hold. The textures are what that looks like on a Tuesday — the feel of an ordinary week. Hover or tap a card to turn it over.</p>
+      <p class="lede">The strands are what we hold. The textures are what that looks like on a Tuesday — the feel of an ordinary week. <span class="hov">Hover over</span><span class="tap">Tap</span> a card to turn it over.</p>
     </header>
     <div class="tgrid" id="tgrid"></div>
     <div class="woven rv"><span>Woven through every one:</span><span class="pill"><span class="mask" style="--m:url(img/textures/spirituality.png)" aria-hidden="true"></span>Word &amp; Spirit</span><span class="pill"><span class="mask" style="--m:url(img/textures/justice.png)" aria-hidden="true"></span>Justice-seeking</span><span class="pill"><span class="mask" style="--m:url(img/textures/kingdom-dreams.png)" aria-hidden="true"></span>Kingdom dreaming</span></div>
@@ -288,19 +292,20 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
 .slide.text{background:var(--bg);color:var(--ink);padding:34px;display:flex;flex-direction:column;justify-content:space-between}
 .slide.text q{font-size:clamp(1.6rem,1.3rem + 1vw,2.3rem);line-height:1.15;quotes:"“" "”"}
 .slide.text.alt{background:var(--accent);color:#1a1209}
+.swipe{display:none;font-weight:400;opacity:.85}.life.flat .swipe{display:inline}
 .life.flat .pin{position:static;height:auto;padding:80px 0}.life.flat .track{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}.life.flat .slide{scroll-snap-align:start}
 </style>
 <section class="life" id="life">
   <div class="pin">
-    <div class="head"><h2>Life together, up close.</h2><p>Shared meals, open doors, waiting-room friendships, early mornings by the river. Not a programme — a way of life.</p></div>
+    <div class="head"><h2>Life together, up close.</h2><p>Shared meals, open doors, waiting-room friendships, early mornings by the river. Not a programme — a way of life.<span class="swipe"> Swipe to see more →</span></p></div>
     <div class="track" id="track">
-      <figure class="slide"><img src="img/ngatiawa.webp" alt="People of all ages crowded into a bunting-strung room, singing together" loading="lazy"><figcaption><b>The stretchy whānau</b>Gathered at Ngatiawa — kids, elders, musicians, newcomers.</figcaption></figure>
+      <figure class="slide"><img src="img/ngatiawa.webp" srcset="img/ngatiawa-900.webp 900w, img/ngatiawa.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="People of all ages crowded into a bunting-strung room, singing together" loading="lazy"><figcaption><b>The stretchy whānau</b>Gathered at Ngatiawa — kids, elders, musicians, newcomers.</figcaption></figure>
       <div class="slide text"><q>Friendship over programmes, always.</q><span>One of our seven textures</span></div>
-      <figure class="slide"><img src="img/hero.webp" alt="Still water at dawn with native bush and low hills" loading="lazy"><figcaption><b>A thin place</b>The Reikorangi Valley, home of our mother house.</figcaption></figure>
-      <figure class="slide"><img src="img/candle.webp" alt="Candle, cross and prayer stones" loading="lazy"><figcaption><b>Held in prayer</b>Every team keeps rhythms of prayer and rest.</figcaption></figure>
+      <figure class="slide"><img src="img/hero.webp" srcset="img/hero-900.webp 900w, img/hero.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="Still water at dawn with native bush and low hills" loading="lazy"><figcaption><b>A thin place</b>The Reikorangi Valley, home of our mother house.</figcaption></figure>
+      <figure class="slide"><img src="img/candle.webp" srcset="img/candle-900.webp 900w, img/candle.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="Candle, cross and prayer stones" loading="lazy"><figcaption><b>Held in prayer</b>Every team keeps rhythms of prayer and rest.</figcaption></figure>
       <div class="slide text alt"><q>We live in milk-sharing distance.</q><span>Close enough to borrow, close enough to notice</span></div>
-      <figure class="slide"><img src="img/hui.webp" alt="Orange sunrise over a lake fringed with reeds" loading="lazy"><figcaption><b>Sunrise hui</b>Beginning the day together, facing the light.</figcaption></figure>
-      <figure class="slide fit"><img src="img/protest.webp" alt="Linocut: Prayer as Protest" loading="lazy"><figcaption><b>Prayer as protest</b>Faith that stands alongside its neighbours.</figcaption></figure>
+      <figure class="slide"><img src="img/hui.webp" srcset="img/hui-900.webp 900w, img/hui.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="Orange sunrise over a lake fringed with reeds" loading="lazy"><figcaption><b>Sunrise hui</b>Beginning the day together, facing the light.</figcaption></figure>
+      <figure class="slide fit"><img src="img/protest.webp" srcset="img/protest-900.webp 900w, img/protest.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="Linocut: Prayer as Protest" loading="lazy"><figcaption><b>Prayer as protest</b>Faith that stands alongside its neighbours.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -318,7 +323,7 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
 .mother{isolation:isolate}.mother:hover img{transform:scale(1.06)}
 .mother .tag{align-self:flex-start;background:var(--accent);color:#1a1209;font-weight:400;padding:6px 14px;border-radius:999px;margin-bottom:auto}
 .mother h3{font-size:clamp(2rem,1.5rem + 2vw,3.2rem)}.mother p{max-width:46ch}
-.mother a{color:#fff;font-weight:400}
+.mother a{color:#fff;font-weight:400;display:inline-block;padding:10px 0}
 .place{border-radius:24px;padding:26px;background:var(--bg2);position:relative;overflow:hidden;transition:background .4s,color .4s,transform .4s}
 .place::before{content:"";position:absolute;inset:auto -30% -60% auto;width:200px;height:200px;border-radius:50%;background:var(--brand);opacity:.1;transition:transform .6s}
 .place:hover{background:var(--brand);color:var(--on-brand);transform:translateY(-6px)}.place:hover::before{transform:scale(3);opacity:.15}
@@ -334,7 +339,7 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
       <div class="stats"><div><b data-count="6">6</b>places</div><div><b data-count="3">3</b>strands</div><div><b data-count="7">7</b>textures</div></div>
     </header>
     <div class="pgrid">
-      <article class="mother rv"><img src="img/hero.webp" alt="Dawn over water in the Reikorangi Valley" loading="lazy"><span class="tag">Mother house</span><div class="sub">Reikorangi Valley</div><h3>Ngatiawa River Monastery</h3><p>Our mother house. A thin place of prayer and radical hospitality nestled in the valley — the heartbeat of the whole movement.</p><a href="#visit">Plan a visit →</a></article>
+      <article class="mother rv"><img src="img/hero.webp" srcset="img/hero-900.webp 900w, img/hero.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="Dawn over water in the Reikorangi Valley" loading="lazy"><span class="tag">Mother house</span><div class="sub">Reikorangi Valley</div><h3>Ngatiawa River Monastery</h3><p>Our mother house. A thin place of prayer and radical hospitality nestled in the valley — the heartbeat of the whole movement.</p><a href="#visit">Plan a visit →</a></article>
       <div id="plist" style="display:contents"></div>
     </div>
   </div>
@@ -383,7 +388,7 @@ p{margin:0 0 1em;max-width:64ch}a{color:inherit}img{display:block;max-width:100%
 .visit small{display:block;margin-top:14px;opacity:.8}
 </style>
 <section class="visit" id="visit">
-  <img src="img/hui.webp" alt="" data-speed=".12" loading="lazy">
+  <img src="img/hui.webp" srcset="img/hui-900.webp 900w, img/hui.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="" data-speed=".12" loading="lazy">
   <div class="wrap"><div class="box rv">
     <div class="kicker">Ngatiawa River Monastery</div>
     <h2>Come and be held.</h2>
@@ -427,7 +432,7 @@ details .ans{overflow:hidden;color:var(--muted)}
 .connect .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,90px)}
 .person{display:flex;gap:18px;align-items:center;margin-top:28px;padding:18px;border-radius:20px;background:color-mix(in srgb,var(--on-brand) 12%,transparent)}
 .person .mask{--m:url(img/brand/bird.png);width:60px;height:56px;flex:none}
-.person b{display:block;font-size:1.3rem}
+.person a{display:inline-block;padding:10px 0;overflow-wrap:anywhere}.person b{display:block;font-size:1.3rem}
 form{background:var(--bg);color:var(--ink);border-radius:28px;padding:clamp(22px,4vw,40px);display:grid;gap:18px;box-shadow:0 40px 80px -30px rgba(0,0,0,.45)}
 label{font-weight:400;display:grid;gap:6px}
 input,select,textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 14px;border-radius:14px;border:2px solid color-mix(in srgb,var(--ink) 25%,transparent);background:var(--bg);color:var(--ink);transition:border-color .3s}
@@ -480,7 +485,10 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
 footer .fs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 footer .fs button{width:36px;height:36px;border-radius:50%;border:2px solid var(--on-deep);cursor:pointer}
 footer .fine{margin-top:50px;padding-top:20px;border-top:1px solid color-mix(in srgb,var(--on-deep) 20%,transparent);opacity:.7;font-size:.9rem;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+footer a{overflow-wrap:anywhere}footer ul{gap:0}footer ul a{display:inline-block;padding:11px 0}footer .fine a{padding:11px 0}
+@media(max-width:960px){footer .cols{grid-template-columns:1fr 1fr}footer .cols>div{grid-column:1/-1}}
+@media(max-width:520px){footer .cols{grid-template-columns:1fr}}
+@media(pointer:coarse){footer .fs button{width:44px;height:44px}}
 </style>
 <footer>
   <div class="wrap">
