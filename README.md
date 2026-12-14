@@ -21,5 +21,13 @@ Then open http://localhost:8000
 - Add photos to `public/img/` as .webp (around 1800px on the long edge) and reference them as `img/name.webp`.
 
 ## The enquiry form
-It opens the visitor's email app with a message to stu@urbanvision.org.nz. To capture enquiries
-without email (e.g. into a sheet or CRM), add a small Worker script with a POST /api/enquiry route.
+The form posts to `/api/enquiry`, handled by `src/worker.js`, which emails each enquiry
+through Cloudflare Email Service. The visitor's address is set as the reply-to, so Stu can reply directly.
+
+- Recipient and sender are set in `wrangler.jsonc` (`ENQUIRY_TO`, `ENQUIRY_FROM`).
+  The recipient must be a **verified destination address** in Cloudflare (Email Service → Email Routing →
+  Destination addresses), and must also be listed in `send_email.allowed_destination_addresses`.
+- The sender must be on the onboarded sending domain (urbanvision.org.nz).
+- Spam protection: a hidden "company" field and a 3-second minimum time on the page.
+- If sending fails, the page falls back to opening the visitor's email app.
+- Delivery logs: Cloudflare dashboard → Compute → Email Service → Email Sending.
