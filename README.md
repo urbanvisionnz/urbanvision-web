@@ -7,7 +7,7 @@ A single-page site: `public/index.html` plus its images and fonts. No build step
 Then open http://localhost:8000
 
 ## Deploy to Cloudflare Workers
-1. Open `wrangler.jsonc` and set `"name"` to your Worker's name (e.g. `red-grass-96f3`), or leave it as `urban-vision` to create a new Worker.
+1. Open `wrangler.jsonc` and set `"name"` to your Worker's name (e.g. `red-grass-96f3`), or it is set to `urbanvision-web`, the Worker connected to this repo.
 2. From the repository root:
        npx wrangler login
        npx wrangler deploy
