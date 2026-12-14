@@ -14,6 +14,7 @@ Then open http://localhost:8000
 3. In the Cloudflare dashboard → your Worker → Settings → Domains & Routes, add `urbanvision.org.nz`.
 
 ## Editing
+- Font: Fjalla One (SIL Open Font License, `public/fonts/fjalla-one-OFL.txt`), self-hosted.
 - Copy lives directly in `public/index.html`.
 - Textures and places are arrays near the bottom of the file (search for `const tex=` and `const places=`).
 - Colour schemes: the `[data-scheme=…]` lines at the top of the file, and the `schemes` array in the script.
